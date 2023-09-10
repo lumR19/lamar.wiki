@@ -1,4 +1,4 @@
-[Task](https://github.com/lumR19/lamar/wiki/Task/_edit)
+
 ## summary
 write summary for the software.
 ## detailed overview
