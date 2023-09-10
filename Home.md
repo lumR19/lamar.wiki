@@ -2,4 +2,4 @@ Welcome to APP!
 
 [concept](https://github.com/lumR19/lamar/wiki/concept)
 
-[Task](https://github.com/lumR19/lamar/wiki/Refrence)
+[Refrence](https://github.com/lumR19/lamar/wiki/Refrence)
