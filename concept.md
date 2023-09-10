@@ -1,6 +1,7 @@
 ## summary
-write summary for the software
+write summary for the software.
 ## detailed overview
-write a detailed overview
+write a detailed overview.
 ## Example
-write an example here
+write an example here.
+you can insert an image here also.
